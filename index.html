@@ -1,1 +1,109 @@
-
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101a2d">
+  <meta name="description" content="告別 2026，迎接 2027。收藏年末的感謝，寫下新年的期待。">
+  <title>再見 2026，你好 2027｜年末祝福與新年展望</title>
+  <style>
+    :root { --navy:#101a2d; --gold:#e8c982; --cream:#fff8e9; --muted:#d7d2c5; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; color:var(--cream); font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif; background:radial-gradient(ellipse at 50% 5%,rgba(232,201,130,.16),transparent 38%),linear-gradient(160deg,var(--navy),#0b1220 72%); overflow-x:hidden; }
+    #stars { position:fixed; inset:0; width:100%; height:100%; pointer-events:none; z-index:0; }
+    .page { position:relative; z-index:1; }
+    .hero { min-height:100svh; display:grid; place-items:center; text-align:center; padding:80px 22px 70px; position:relative; }
+    .hero-inner { max-width:850px; }
+    .eyebrow { color:var(--gold); letter-spacing:.34em; font-size:.78rem; }
+    h1 { font-weight:500; line-height:1.35; margin:24px 0 14px; font-size:clamp(2.5rem,8vw,5.8rem); }
+    h1 span { color:var(--gold); display:block; }
+    .hero p { color:var(--muted); letter-spacing:.12em; font-size:clamp(.95rem,2vw,1.15rem); }
+    .ornament { width:90px; height:1px; background:var(--gold); margin:32px auto; opacity:.8; }
+    .cta { display:inline-block; margin-top:22px; padding:13px 27px; border:1px solid var(--gold); border-radius:999px; color:var(--gold); text-decoration:none; letter-spacing:.12em; transition:.25s ease; }
+    .cta:hover { color:var(--navy); background:var(--gold); transform:translateY(-2px); }
+    .scroll-hint { position:absolute; bottom:26px; color:#a9a99f; font-size:.75rem; letter-spacing:.2em; }
+    section { padding:95px 22px; }
+    .section-inner { max-width:900px; margin:auto; }
+    .section-label { color:var(--gold); letter-spacing:.28em; font-size:.75rem; text-align:center; }
+    h2 { text-align:center; font-size:clamp(1.8rem,4vw,2.7rem); font-weight:400; margin:15px 0 18px; }
+    .lead { color:var(--muted); text-align:center; line-height:2; max-width:660px; margin:0 auto 42px; }
+    .quote-card { border:1px solid rgba(232,201,130,.35); background:rgba(255,255,255,.035); padding:clamp(28px,5vw,52px); border-radius:18px; text-align:center; box-shadow:0 20px 70px rgba(0,0,0,.16); }
+    .quote-card p { line-height:2.2; color:#f2ead9; font-size:clamp(1rem,2.2vw,1.18rem); margin:0; }
+    .quote-mark { color:var(--gold); font-family:Georgia,serif; font-size:3rem; line-height:1; }
+    .goals { display:grid; grid-template-columns:repeat(2,1fr); gap:16px; margin-top:42px; }
+    .goal { padding:25px 23px; border-radius:14px; border:1px solid rgba(255,255,255,.12); background:rgba(255,255,255,.035); min-height:145px; }
+    .goal .num { color:var(--gold); font-family:Georgia,serif; font-size:1.4rem; }
+    .goal h3 { font-weight:500; margin:12px 0 8px; }
+    .goal p { color:var(--muted); line-height:1.8; margin:0; font-size:.92rem; }
+    .wish { text-align:center; padding:95px 22px 110px; background:linear-gradient(180deg,transparent,rgba(232,201,130,.07)); }
+    .wish h2 { color:var(--gold); }
+    .wish p { color:var(--muted); line-height:2.1; }
+    button { cursor:pointer; background:transparent; color:var(--gold); border:1px solid var(--gold); border-radius:999px; padding:13px 25px; font:inherit; letter-spacing:.1em; margin-top:22px; transition:.25s ease; }
+    button:hover { background:var(--gold); color:var(--navy); }
+    #wishMessage { min-height:2em; color:var(--cream); margin-top:24px; }
+    footer { text-align:center; padding:25px 18px 35px; color:#8f958f; font-size:.78rem; letter-spacing:.08em; }
+    .fade { opacity:0; transform:translateY(22px); transition:opacity .8s ease,transform .8s ease; }
+    .fade.show { opacity:1; transform:translateY(0); }
+    @media(max-width:620px) { .goals { grid-template-columns:1fr; } section { padding:75px 20px; } .goal { min-height:auto; } }
+    @media(prefers-reduced-motion:reduce) { *,*::before,*::after { scroll-behavior:auto!important; transition-duration:.01ms!important; } }
+  </style>
+</head>
+<body>
+  <canvas id="stars" aria-hidden="true"></canvas>
+  <main class="page">
+    <header class="hero">
+      <div class="hero-inner">
+        <div class="eyebrow">A YEAR TO REMEMBER · A FUTURE TO WELCOME</div>
+        <h1>再見 2026，<span>你好 2027</span></h1>
+        <p>感謝過去的每一步，期待未來的每一刻。</p>
+        <div class="ornament"></div>
+        <p>把今年的故事好好收藏，帶著希望走向新的一年。</p>
+        <a class="cta" href="#reflection">開啟新一頁</a>
+      </div>
+      <div class="scroll-hint">SCROLL TO EXPLORE　↓</div>
+    </header>
+    <section id="reflection">
+      <div class="section-inner fade">
+        <div class="section-label">GOODBYE, 2026</div>
+        <h2>把感謝留在歲末</h2>
+        <p class="lead">一年即將走到尾聲，也許有驚喜、有挑戰，也有還來不及完成的願望。每一段經歷，都讓我們更靠近想成為的自己。</p>
+        <div class="quote-card"><div class="quote-mark">“</div><p>謝謝這一年努力生活的自己。<br>謝謝每一次相遇、每一份陪伴，<br>也謝謝那些不容易的時刻，讓我們學會堅強。<br>願所有認真走過的日子，都成為心中溫柔的光。</p></div>
+      </div>
+    </section>
+    <section id="outlook">
+      <div class="section-inner fade">
+        <div class="section-label">HELLO, 2027</div>
+        <h2>寫給新一年的自己</h2>
+        <p class="lead">新的一年，不必急著成為完美的人。只要願意開始、持續前進，每一個小小的改變都值得鼓勵。</p>
+        <div class="goals">
+          <article class="goal"><div class="num">01</div><h3>勇敢嘗試</h3><p>走出熟悉的舒適圈，為自己開啟更多可能。</p></article>
+          <article class="goal"><div class="num">02</div><h3>持續成長</h3><p>保持好奇與學習，讓每一天都比昨天更進步一點。</p></article>
+          <article class="goal"><div class="num">03</div><h3>珍惜重要的人</h3><p>把時間留給家人、朋友，也別忘了好好陪伴自己。</p></article>
+          <article class="goal"><div class="num">04</div><h3>平安健康</h3><p>照顧身心、保持生活節奏，踏實迎接每一個明天。</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="wish">
+      <div class="section-inner fade">
+        <div class="section-label">A LITTLE WISH FOR YOU</div>
+        <h2>願新的一年，所願皆所得</h2>
+        <p>願你有勇氣追逐想要的生活，<br>有能力擁抱變化，也有溫柔善待自己的心。<br>願平凡的日子有小小的幸福，努力的方向都有光。</p>
+        <button id="wishButton" type="button">抽一張新年祝福</button>
+        <p id="wishMessage" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+  <footer>GOODBYE 2026 · WELCOME 2027<br>願每一個新的開始，都充滿希望。</footer>
+  <script>
+    const canvas=document.getElementById('stars'),ctx=canvas.getContext('2d');let stars=[];
+    function resizeCanvas(){const dpr=Math.min(window.devicePixelRatio||1,2);canvas.width=innerWidth*dpr;canvas.height=innerHeight*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);stars=Array.from({length:Math.min(100,Math.floor(innerWidth/10))},()=>({x:Math.random()*innerWidth,y:Math.random()*innerHeight,r:Math.random()*1.4+.25,a:Math.random()*.65+.2,speed:Math.random()*.008+.002}));}
+    function drawStars(){ctx.clearRect(0,0,innerWidth,innerHeight);for(const s of stars){s.a+=s.speed;const alpha=.35+Math.abs(Math.sin(s.a))*.55;ctx.beginPath();ctx.arc(s.x,s.y,s.r,0,Math.PI*2);ctx.fillStyle=`rgba(255,230,177,${alpha})`;ctx.fill();}requestAnimationFrame(drawStars);}
+    resizeCanvas();drawStars();window.addEventListener('resize',resizeCanvas);
+    const observer=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('show');observer.unobserve(entry.target);}});},{threshold:.12});
+    document.querySelectorAll('.fade').forEach(el=>observer.observe(el));
+    const wishes=['願你心中有光，腳下有路，所走的每一步都算數。','願新的一年，好事正好發生，努力都有回響。','願你有勇氣重新開始，也有耐心慢慢成長。','願生活有驚喜，日常有溫暖，身邊有值得珍惜的人。','願平安健康常伴左右，喜歡的事情都能一步步實現。'];
+    document.getElementById('wishButton').addEventListener('click',()=>{document.getElementById('wishMessage').textContent=wishes[Math.floor(Math.random()*wishes.length)];});
+  </script>
+</body>
+</html>
